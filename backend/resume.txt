@@ -1,0 +1,5 @@
+Resume of Jane Doe
+Email: jane.doe@example.com
+Role: Full Stack Developer
+Skills: React, Next.js, Node.js, Express, JavaScript, TypeScript, Tailwind CSS, PostgreSQL, Git
+Experience: 3 years building web applications.
